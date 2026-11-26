@@ -1,0 +1,9 @@
+assigned_team,severity,sla_hours,ticket_count,financial_exposure_usd
+RCM Global Operations,Critical,4,160,65616.93
+Data Engineering (EHR Sync),Critical,4,148,53340.76
+Medical Coding & Billing Ops,Critical,4,134,37668.68
+Account Management,Critical,4,126,34761.04
+Provider Credentialing,High,12,103,26121.06
+Data Engineering (Billing Feed),High,12,101,28234.83
+Medical Coding & Billing Ops,High,12,86,24504.85
+Senior RCM Auditor,Warning,24,91,674159.49

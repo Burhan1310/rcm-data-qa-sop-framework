@@ -1,0 +1,950 @@
+batch_date,claim_id,encounter_id,payer_name,rule_code,issue_type,severity,sla_hours,assigned_team,billed_amount
+2026-10-01,CLM-000163,ENC-000163,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,282.57
+2026-10-01,CLM-000200,ENC-000200,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,211.2
+2026-10-01,CLM-000222,ENC-000222,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,319.64
+2026-10-01,CLM-000377,ENC-000377,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,368.91
+2026-10-01,CLM-000526,ENC-000526,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,197.58
+2026-10-01,CLM-000541,ENC-000541,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,370.01
+2026-10-01,CLM-000572,ENC-000572,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,337.09
+2026-10-01,CLM-000595,ENC-000595,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,328.5
+2026-10-02,CLM-000735,ENC-000735,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,326.08
+2026-10-02,CLM-000766,ENC-000766,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,224.59
+2026-10-02,CLM-000832,ENC-000832,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,198.23
+2026-10-02,CLM-000853,ENC-000853,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,384.71
+2026-10-02,CLM-000934,ENC-000934,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,425.04
+2026-10-02,CLM-000936,ENC-000936,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,160.42
+2026-10-02,CLM-000996,ENC-000996,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,346.5
+2026-10-02,CLM-001080,ENC-001080,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,332.62
+2026-10-02,CLM-001108,ENC-001108,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,78.3
+2026-10-02,CLM-001111,ENC-001111,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,313.81
+2026-10-02,CLM-001149,ENC-001149,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,371.63
+2026-10-02,CLM-001194,ENC-001194,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,398.08
+2026-10-02,CLM-001255,ENC-001255,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,294.22
+2026-10-02,CLM-001298,ENC-001298,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,323.55
+2026-10-02,CLM-001389,ENC-001389,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,390.21
+2026-10-03,CLM-001756,ENC-001756,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,298.73
+2026-10-03,CLM-001866,ENC-001866,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,297.38
+2026-10-03,CLM-001938,ENC-001938,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,204.94
+2026-10-03,CLM-002087,ENC-002087,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,438.07
+2026-10-04,CLM-002108,ENC-002108,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,299.32
+2026-10-04,CLM-002117,ENC-002117,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,472.52
+2026-10-04,CLM-002151,ENC-002151,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,80.42
+2026-10-04,CLM-002183,ENC-002183,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,217.01
+2026-10-04,CLM-002277,ENC-002277,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,274.41
+2026-10-04,CLM-002290,ENC-002290,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,177.11
+2026-10-04,CLM-002417,ENC-002417,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,121.95
+2026-10-04,CLM-002437,ENC-002437,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,222.46
+2026-10-04,CLM-002466,ENC-002466,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,152.06
+2026-10-04,CLM-002599,ENC-002599,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,158.47
+2026-10-04,CLM-002733,ENC-002733,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,80.75
+2026-10-04,CLM-002772,ENC-002772,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,93.15
+2026-10-05,CLM-003083,ENC-003083,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,249.39
+2026-10-05,CLM-003103,ENC-003103,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,293.83
+2026-10-05,CLM-003145,ENC-003145,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,381.02
+2026-10-05,CLM-003146,ENC-003146,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,232.91
+2026-10-05,CLM-003148,ENC-003148,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,278.28
+2026-10-05,CLM-003422,ENC-003422,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,248.89
+2026-10-05,CLM-003454,ENC-003454,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,456.79
+2026-10-05,CLM-003455,ENC-003455,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,268.18
+2026-10-06,CLM-003577,ENC-003577,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,360.4
+2026-10-06,CLM-003679,ENC-003679,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,154.22
+2026-10-06,CLM-003919,ENC-003919,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,432.36
+2026-10-06,CLM-003959,ENC-003959,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,337.31
+2026-10-06,CLM-004089,ENC-004089,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,220.06
+2026-10-07,CLM-004202,ENC-004202,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,109.63
+2026-10-07,CLM-004422,ENC-004422,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,162.81
+2026-10-07,CLM-004469,ENC-004469,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,393.11
+2026-10-07,CLM-004651,ENC-004651,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,187.88
+2026-10-07,CLM-004750,ENC-004750,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,109.82
+2026-10-07,CLM-004759,ENC-004759,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,470.85
+2026-10-07,CLM-004860,ENC-004860,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,160.76
+2026-10-08,CLM-004906,ENC-004906,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,462.02
+2026-10-08,CLM-004954,ENC-004954,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,401.84
+2026-10-08,CLM-004983,ENC-004983,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,306.59
+2026-10-08,CLM-005102,ENC-005102,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,337.12
+2026-10-08,CLM-005123,ENC-005123,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,168.45
+2026-10-08,CLM-005128,ENC-005128,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,407.56
+2026-10-08,CLM-005268,ENC-005268,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,345.12
+2026-10-08,CLM-005298,ENC-005298,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,319.66
+2026-10-08,CLM-005412,ENC-005412,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,244.73
+2026-10-08,CLM-005438,ENC-005438,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,257.09
+2026-10-08,CLM-005471,ENC-005471,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,95.19
+2026-10-08,CLM-005501,ENC-005501,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,217.82
+2026-10-09,CLM-005621,ENC-005621,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,197.3
+2026-10-09,CLM-005717,ENC-005717,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,422.56
+2026-10-09,CLM-005884,ENC-005884,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,89.58
+2026-10-09,CLM-006109,ENC-006109,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,398.83
+2026-10-09,CLM-006123,ENC-006123,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,317.93
+2026-10-09,CLM-006186,ENC-006186,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,169.09
+2026-10-09,CLM-006197,ENC-006197,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,416.56
+2026-10-09,CLM-006259,ENC-006259,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,458.76
+2026-10-09,CLM-006299,ENC-006299,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,366.34
+2026-10-10,CLM-006328,ENC-006328,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,471.23
+2026-10-10,CLM-006365,ENC-006365,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,405.42
+2026-10-10,CLM-006393,ENC-006393,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,425.19
+2026-10-10,CLM-006430,ENC-006430,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,200.82
+2026-10-10,CLM-006502,ENC-006502,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,372.75
+2026-10-10,CLM-006519,ENC-006519,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,353.52
+2026-10-10,CLM-006642,ENC-006642,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,328.44
+2026-10-10,CLM-006729,ENC-006729,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,77.96
+2026-10-10,CLM-006814,ENC-006814,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,231.34
+2026-10-10,CLM-006883,ENC-006883,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,134.5
+2026-10-10,CLM-006950,ENC-006950,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,261.76
+2026-10-10,CLM-006977,ENC-006977,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,303.15
+2026-10-11,CLM-007067,ENC-007067,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,464.54
+2026-10-11,CLM-007075,ENC-007075,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,300.26
+2026-10-11,CLM-007167,ENC-007167,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,172.26
+2026-10-11,CLM-007257,ENC-007257,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,281.87
+2026-10-11,CLM-007436,ENC-007436,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,303.54
+2026-10-11,CLM-007496,ENC-007496,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,276.47
+2026-10-11,CLM-007532,ENC-007532,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,454.35
+2026-10-11,CLM-007575,ENC-007575,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,423.68
+2026-10-12,CLM-007754,ENC-007754,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,198.55
+2026-10-12,CLM-007801,ENC-007801,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,398.08
+2026-10-12,CLM-007990,ENC-007990,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,136.41
+2026-10-12,CLM-008060,ENC-008060,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,271.2
+2026-10-12,CLM-008122,ENC-008122,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,342.74
+2026-10-12,CLM-008152,ENC-008152,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,476.81
+2026-10-12,CLM-008226,ENC-008226,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,159.99
+2026-10-12,CLM-008240,ENC-008240,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,251.13
+2026-10-12,CLM-008276,ENC-008276,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,340.48
+2026-10-12,CLM-008309,ENC-008309,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,275.15
+2026-10-12,CLM-008352,ENC-008352,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,123.56
+2026-10-13,CLM-008428,ENC-008428,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,351.83
+2026-10-13,CLM-008429,ENC-008429,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,322.11
+2026-10-13,CLM-008458,ENC-008458,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,199.28
+2026-10-13,CLM-008723,ENC-008723,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,111.54
+2026-10-13,CLM-008755,ENC-008755,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,265.16
+2026-10-13,CLM-008817,ENC-008817,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,77.98
+2026-10-13,CLM-008818,ENC-008818,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,338.7
+2026-10-13,CLM-008832,ENC-008832,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,246.75
+2026-10-13,CLM-008858,ENC-008858,Medicare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,147.22
+2026-10-13,CLM-008997,ENC-008997,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,446.31
+2026-10-13,CLM-009013,ENC-009013,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,323.23
+2026-10-13,CLM-009037,ENC-009037,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,256.56
+2026-10-14,CLM-009180,ENC-009180,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,279.13
+2026-10-14,CLM-009212,ENC-009212,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,114.55
+2026-10-14,CLM-009216,ENC-009216,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,290.29
+2026-10-14,CLM-009351,ENC-009351,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,154.65
+2026-10-14,CLM-009368,ENC-009368,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,187.15
+2026-10-14,CLM-009411,ENC-009411,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,386.86
+2026-10-14,CLM-009522,ENC-009522,Medicaid,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,225.28
+2026-10-14,CLM-009614,ENC-009614,Aetna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,479.65
+2026-10-14,CLM-009774,ENC-009774,Cigna,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,474.64
+2026-10-14,CLM-009795,ENC-009795,BlueCross,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,213.48
+2026-10-02,CLM-DUP-0057,ENC-001108,UnitedHealthcare,QA-001,Missing or Malformed ICD-10 Code,Critical,4,Medical Coding & Billing Ops,78.3
+2026-10-01,CLM-000043,ENC-000043,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,275.68
+2026-10-01,CLM-000116,ENC-000116,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,210.64
+2026-10-01,CLM-000197,ENC-000197,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,99.77
+2026-10-01,CLM-000236,ENC-000236,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,392.26
+2026-10-01,CLM-000273,ENC-000273,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,166.85
+2026-10-01,CLM-000275,ENC-000275,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,422.44
+2026-10-01,CLM-000298,ENC-000298,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,444.89
+2026-10-01,CLM-000347,ENC-000347,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,356.8
+2026-10-01,CLM-000471,ENC-000471,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,429.77
+2026-10-01,CLM-000499,ENC-000499,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,138.31
+2026-10-01,CLM-000519,ENC-000519,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,146.54
+2026-10-01,CLM-000566,ENC-000566,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,294.05
+2026-10-01,CLM-000574,ENC-000574,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,138.98
+2026-10-01,CLM-000591,ENC-000591,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,345.45
+2026-10-01,CLM-000637,ENC-000637,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,194.55
+2026-10-02,CLM-000741,ENC-000741,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,380.88
+2026-10-02,CLM-000783,ENC-000783,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,224.25
+2026-10-02,CLM-001017,ENC-001017,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,151.7
+2026-10-02,CLM-001027,ENC-001027,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,337.19
+2026-10-02,CLM-001062,ENC-001062,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,425.89
+2026-10-02,CLM-001078,ENC-001078,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,457.11
+2026-10-02,CLM-001112,ENC-001112,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,389.27
+2026-10-02,CLM-001185,ENC-001185,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,355.82
+2026-10-02,CLM-001211,ENC-001211,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,76.98
+2026-10-02,CLM-001230,ENC-001230,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,260.59
+2026-10-03,CLM-001468,ENC-001468,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,336.31
+2026-10-03,CLM-001509,ENC-001509,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,369.5
+2026-10-03,CLM-001527,ENC-001527,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,190.2
+2026-10-03,CLM-001669,ENC-001669,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,322.15
+2026-10-03,CLM-001847,ENC-001847,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,343.73
+2026-10-03,CLM-001903,ENC-001903,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,171.76
+2026-10-03,CLM-001923,ENC-001923,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,287.97
+2026-10-03,CLM-002079,ENC-002079,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,299.25
+2026-10-04,CLM-002284,ENC-002284,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,348.74
+2026-10-04,CLM-002312,ENC-002312,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,352.53
+2026-10-04,CLM-002334,ENC-002334,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,375.52
+2026-10-04,CLM-002389,ENC-002389,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,348.03
+2026-10-04,CLM-002473,ENC-002473,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,109.97
+2026-10-04,CLM-002483,ENC-002483,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,207.87
+2026-10-04,CLM-002484,ENC-002484,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,242.35
+2026-10-04,CLM-002661,ENC-002661,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,258.5
+2026-10-04,CLM-002788,ENC-002788,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,235.45
+2026-10-05,CLM-002833,ENC-002833,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,267.8
+2026-10-05,CLM-002917,ENC-002917,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,130.44
+2026-10-05,CLM-002990,ENC-002990,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,466.38
+2026-10-05,CLM-003318,ENC-003318,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,256.26
+2026-10-05,CLM-003397,ENC-003397,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,180.15
+2026-10-05,CLM-003411,ENC-003411,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,242.8
+2026-10-05,CLM-003414,ENC-003414,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,86.79
+2026-10-06,CLM-003509,ENC-003509,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,121.4
+2026-10-06,CLM-003739,ENC-003739,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,258.05
+2026-10-06,CLM-003772,ENC-003772,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,342.29
+2026-10-06,CLM-003821,ENC-003821,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,182.41
+2026-10-06,CLM-003847,ENC-003847,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,258.28
+2026-10-06,CLM-003898,ENC-003898,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,295.0
+2026-10-06,CLM-003941,ENC-003941,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,226.58
+2026-10-06,CLM-004020,ENC-004020,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,383.88
+2026-10-06,CLM-004051,ENC-004051,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,351.69
+2026-10-06,CLM-004060,ENC-004060,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,416.8
+2026-10-06,CLM-004095,ENC-004095,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,413.28
+2026-10-07,CLM-004409,ENC-004409,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,190.61
+2026-10-07,CLM-004517,ENC-004517,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,301.02
+2026-10-07,CLM-004708,ENC-004708,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,145.32
+2026-10-07,CLM-004757,ENC-004757,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,412.25
+2026-10-07,CLM-004880,ENC-004880,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,281.09
+2026-10-08,CLM-004930,ENC-004930,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,294.58
+2026-10-08,CLM-004944,ENC-004944,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,249.24
+2026-10-08,CLM-004948,ENC-004948,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,171.84
+2026-10-08,CLM-004981,ENC-004981,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,219.39
+2026-10-08,CLM-005174,ENC-005174,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,201.29
+2026-10-08,CLM-005282,ENC-005282,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,301.3
+2026-10-08,CLM-005503,ENC-005503,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,195.31
+2026-10-09,CLM-005768,ENC-005768,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,271.87
+2026-10-09,CLM-005793,ENC-005793,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,193.71
+2026-10-09,CLM-005827,ENC-005827,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,204.0
+2026-10-09,CLM-006042,ENC-006042,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,90.89
+2026-10-09,CLM-006048,ENC-006048,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,435.04
+2026-10-09,CLM-006071,ENC-006071,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,403.19
+2026-10-09,CLM-006279,ENC-006279,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,281.64
+2026-10-10,CLM-006345,ENC-006345,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,363.49
+2026-10-10,CLM-006451,ENC-006451,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,377.59
+2026-10-10,CLM-006500,ENC-006500,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,437.19
+2026-10-10,CLM-006622,ENC-006622,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,194.55
+2026-10-10,CLM-006886,ENC-006886,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,317.21
+2026-10-10,CLM-006990,ENC-006990,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,140.39
+2026-10-11,CLM-007032,ENC-007032,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,149.11
+2026-10-11,CLM-007149,ENC-007149,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,380.61
+2026-10-11,CLM-007346,ENC-007346,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,94.0
+2026-10-11,CLM-007406,ENC-007406,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,377.12
+2026-10-11,CLM-007476,ENC-007476,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,316.81
+2026-10-11,CLM-007498,ENC-007498,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,190.2
+2026-10-11,CLM-007568,ENC-007568,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,408.57
+2026-10-11,CLM-007580,ENC-007580,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,225.62
+2026-10-11,CLM-007659,ENC-007659,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,370.68
+2026-10-12,CLM-007758,ENC-007758,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,125.4
+2026-10-12,CLM-007837,ENC-007837,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,241.5
+2026-10-12,CLM-007941,ENC-007941,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,465.56
+2026-10-12,CLM-007943,ENC-007943,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,307.58
+2026-10-12,CLM-008105,ENC-008105,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,125.3
+2026-10-12,CLM-008107,ENC-008107,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,310.22
+2026-10-12,CLM-008209,ENC-008209,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,143.37
+2026-10-12,CLM-008387,ENC-008387,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,367.31
+2026-10-13,CLM-008479,ENC-008479,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,273.48
+2026-10-13,CLM-008519,ENC-008519,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,151.22
+2026-10-13,CLM-008578,ENC-008578,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,125.52
+2026-10-13,CLM-008661,ENC-008661,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,356.1
+2026-10-13,CLM-008683,ENC-008683,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,450.36
+2026-10-13,CLM-008753,ENC-008753,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,410.9
+2026-10-13,CLM-008771,ENC-008771,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,174.91
+2026-10-13,CLM-008783,ENC-008783,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,411.56
+2026-10-13,CLM-008805,ENC-008805,Medicare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,209.84
+2026-10-13,CLM-008856,ENC-008856,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,455.61
+2026-10-13,CLM-008869,ENC-008869,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,133.19
+2026-10-13,CLM-008887,ENC-008887,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,244.9
+2026-10-13,CLM-008926,ENC-008926,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,406.26
+2026-10-14,CLM-009147,ENC-009147,UnitedHealthcare,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,103.72
+2026-10-14,CLM-009202,ENC-009202,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,345.55
+2026-10-14,CLM-009308,ENC-009308,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,286.28
+2026-10-14,CLM-009409,ENC-009409,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,408.24
+2026-10-14,CLM-009562,ENC-009562,Medicaid,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,112.65
+2026-10-14,CLM-009584,ENC-009584,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,289.54
+2026-10-14,CLM-009677,ENC-009677,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,208.62
+2026-10-14,CLM-009708,ENC-009708,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,397.44
+2026-10-14,CLM-009747,ENC-009747,Cigna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,364.63
+2026-10-01,CLM-DUP-0024,ENC-000519,BlueCross,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,146.54
+2026-10-02,CLM-DUP-0041,ENC-000783,Aetna,QA-002,Missing Patient Insurance ID,Critical,4,Account Management,224.25
+2026-10-01,CLM-000044,ENC-000044,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),389.9
+2026-10-01,CLM-000097,ENC-000097,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),277.59
+2026-10-01,CLM-000271,ENC-000271,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),170.52
+2026-10-01,CLM-000317,ENC-000317,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),153.81
+2026-10-01,CLM-000320,ENC-000320,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),253.21
+2026-10-01,CLM-000439,ENC-000439,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),461.81
+2026-10-01,CLM-000648,ENC-000648,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),334.87
+2026-10-02,CLM-000793,ENC-000793,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),117.66
+2026-10-02,CLM-000847,ENC-000847,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),223.11
+2026-10-02,CLM-000866,ENC-000866,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),390.79
+2026-10-02,CLM-001193,ENC-001193,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),316.01
+2026-10-02,CLM-001217,ENC-001217,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),402.07
+2026-10-02,CLM-001313,ENC-001313,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),386.37
+2026-10-02,CLM-001367,ENC-001367,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),397.13
+2026-10-03,CLM-001582,ENC-001582,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),133.98
+2026-10-03,CLM-001656,ENC-001656,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),216.62
+2026-10-03,CLM-001984,ENC-001984,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),458.34
+2026-10-04,CLM-002141,ENC-002141,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),430.57
+2026-10-04,CLM-002171,ENC-002171,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),225.45
+2026-10-04,CLM-002238,ENC-002238,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),195.01
+2026-10-04,CLM-002391,ENC-002391,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),307.76
+2026-10-04,CLM-002399,ENC-002399,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),239.62
+2026-10-04,CLM-002405,ENC-002405,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),227.09
+2026-10-04,CLM-002712,ENC-002712,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),183.28
+2026-10-04,CLM-002753,ENC-002753,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),354.75
+2026-10-05,CLM-002866,ENC-002866,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),388.77
+2026-10-05,CLM-002919,ENC-002919,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),428.15
+2026-10-05,CLM-003099,ENC-003099,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),360.36
+2026-10-05,CLM-003325,ENC-003325,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),106.41
+2026-10-05,CLM-003381,ENC-003381,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),90.43
+2026-10-05,CLM-003445,ENC-003445,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),218.69
+2026-10-06,CLM-003503,ENC-003503,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),389.31
+2026-10-06,CLM-003719,ENC-003719,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),144.83
+2026-10-06,CLM-003794,ENC-003794,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),88.59
+2026-10-06,CLM-004070,ENC-004070,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),324.02
+2026-10-06,CLM-004160,ENC-004160,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),384.1
+2026-10-07,CLM-004341,ENC-004341,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),92.36
+2026-10-07,CLM-004420,ENC-004420,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),346.94
+2026-10-07,CLM-004562,ENC-004562,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),84.42
+2026-10-07,CLM-004591,ENC-004591,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),110.03
+2026-10-07,CLM-004729,ENC-004729,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),380.82
+2026-10-07,CLM-004730,ENC-004730,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),314.09
+2026-10-07,CLM-004790,ENC-004790,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),406.16
+2026-10-07,CLM-004803,ENC-004803,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),290.83
+2026-10-07,CLM-004855,ENC-004855,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),370.04
+2026-10-07,CLM-004890,ENC-004890,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),414.27
+2026-10-08,CLM-005087,ENC-005087,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),313.94
+2026-10-08,CLM-005320,ENC-005320,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),172.87
+2026-10-08,CLM-005328,ENC-005328,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),219.63
+2026-10-08,CLM-005333,ENC-005333,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),387.74
+2026-10-08,CLM-005402,ENC-005402,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),224.93
+2026-10-08,CLM-005514,ENC-005514,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),476.08
+2026-10-08,CLM-005572,ENC-005572,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),264.93
+2026-10-09,CLM-005624,ENC-005624,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),76.38
+2026-10-09,CLM-005631,ENC-005631,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),183.81
+2026-10-09,CLM-005658,ENC-005658,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),205.25
+2026-10-09,CLM-005664,ENC-005664,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),393.16
+2026-10-09,CLM-005695,ENC-005695,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),305.36
+2026-10-09,CLM-005699,ENC-005699,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),143.93
+2026-10-09,CLM-005765,ENC-005765,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),450.36
+2026-10-09,CLM-005772,ENC-005772,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),243.23
+2026-10-09,CLM-005775,ENC-005775,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),117.32
+2026-10-09,CLM-005784,ENC-005784,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),436.47
+2026-10-09,CLM-005788,ENC-005788,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),254.5
+2026-10-09,CLM-005851,ENC-005851,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),156.53
+2026-10-09,CLM-005859,ENC-005859,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),128.73
+2026-10-09,CLM-005872,ENC-005872,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),360.17
+2026-10-09,CLM-005879,ENC-005879,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),256.72
+2026-10-09,CLM-005893,ENC-005893,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),211.36
+2026-10-09,CLM-005897,ENC-005897,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),233.26
+2026-10-09,CLM-005901,ENC-005901,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),164.99
+2026-10-09,CLM-005903,ENC-005903,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),85.2
+2026-10-09,CLM-005905,ENC-005905,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),303.15
+2026-10-09,CLM-005908,ENC-005908,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),78.17
+2026-10-09,CLM-005932,ENC-005932,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),467.9
+2026-10-09,CLM-005972,ENC-005972,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),124.08
+2026-10-09,CLM-005975,ENC-005975,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),133.43
+2026-10-09,CLM-005982,ENC-005982,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),211.25
+2026-10-09,CLM-005983,ENC-005983,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),247.06
+2026-10-09,CLM-005996,ENC-005996,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),106.98
+2026-10-09,CLM-006031,ENC-006031,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),468.19
+2026-10-09,CLM-006037,ENC-006037,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),170.26
+2026-10-09,CLM-006041,ENC-006041,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),8582.71
+2026-10-09,CLM-006042,ENC-006042,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),90.89
+2026-10-09,CLM-006068,ENC-006068,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),153.83
+2026-10-09,CLM-006078,ENC-006078,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),228.75
+2026-10-09,CLM-006101,ENC-006101,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),220.24
+2026-10-09,CLM-006147,ENC-006147,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),391.7
+2026-10-09,CLM-006161,ENC-006161,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),96.91
+2026-10-09,CLM-006165,ENC-006165,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),117.15
+2026-10-09,CLM-006171,ENC-006171,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),439.78
+2026-10-09,CLM-006172,ENC-006172,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),420.97
+2026-10-09,CLM-006178,ENC-006178,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),387.61
+2026-10-09,CLM-006202,ENC-006202,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),301.44
+2026-10-09,CLM-006205,ENC-006205,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),6072.0
+2026-10-09,CLM-006206,ENC-006206,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),251.48
+2026-10-09,CLM-006215,ENC-006215,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),448.11
+2026-10-09,CLM-006231,ENC-006231,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),391.42
+2026-10-09,CLM-006253,ENC-006253,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),411.72
+2026-10-09,CLM-006282,ENC-006282,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),311.6
+2026-10-09,CLM-006289,ENC-006289,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),388.16
+2026-10-10,CLM-006344,ENC-006344,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),107.99
+2026-10-10,CLM-006352,ENC-006352,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),186.77
+2026-10-10,CLM-006444,ENC-006444,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),279.73
+2026-10-10,CLM-006479,ENC-006479,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),470.82
+2026-10-10,CLM-006532,ENC-006532,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),362.29
+2026-10-10,CLM-006688,ENC-006688,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),85.02
+2026-10-10,CLM-006722,ENC-006722,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),328.25
+2026-10-10,CLM-006725,ENC-006725,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),328.01
+2026-10-10,CLM-006856,ENC-006856,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),391.63
+2026-10-10,CLM-006955,ENC-006955,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),98.22
+2026-10-11,CLM-007231,ENC-007231,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),359.53
+2026-10-11,CLM-007421,ENC-007421,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),89.27
+2026-10-11,CLM-007621,ENC-007621,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),241.08
+2026-10-11,CLM-007647,ENC-007647,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),143.74
+2026-10-11,CLM-007675,ENC-007675,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),138.41
+2026-10-12,CLM-007713,ENC-007713,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),282.87
+2026-10-12,CLM-007741,ENC-007741,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),272.93
+2026-10-12,CLM-007751,ENC-007751,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),146.09
+2026-10-12,CLM-007949,ENC-007949,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),411.74
+2026-10-12,CLM-007984,ENC-007984,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),311.36
+2026-10-12,CLM-008004,ENC-008004,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),279.97
+2026-10-12,CLM-008071,ENC-008071,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),212.29
+2026-10-12,CLM-008113,ENC-008113,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),462.19
+2026-10-12,CLM-008188,ENC-008188,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),262.98
+2026-10-12,CLM-008205,ENC-008205,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),307.13
+2026-10-12,CLM-008217,ENC-008217,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),90.5
+2026-10-13,CLM-008410,ENC-008410,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),79.0
+2026-10-13,CLM-008588,ENC-008588,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),156.45
+2026-10-13,CLM-008712,ENC-008712,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),354.81
+2026-10-13,CLM-008715,ENC-008715,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),185.23
+2026-10-13,CLM-008720,ENC-008720,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),416.69
+2026-10-13,CLM-008757,ENC-008757,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),89.65
+2026-10-13,CLM-008779,ENC-008779,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),125.67
+2026-10-13,CLM-008815,ENC-008815,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),247.11
+2026-10-13,CLM-008916,ENC-008916,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),76.78
+2026-10-13,CLM-008981,ENC-008981,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),102.84
+2026-10-14,CLM-009121,ENC-009121,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),415.35
+2026-10-14,CLM-009149,ENC-009149,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),267.1
+2026-10-14,CLM-009469,ENC-009469,UnitedHealthcare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),447.9
+2026-10-14,CLM-009606,ENC-009606,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),149.38
+2026-10-14,CLM-009617,ENC-009617,Medicaid,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),379.3
+2026-10-14,CLM-009719,ENC-009719,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),417.63
+2026-10-14,CLM-009725,ENC-009725,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),144.6
+2026-10-14,CLM-009798,ENC-009798,BlueCross,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),251.87
+2026-10-01,CLM-DUP-0027,ENC-000097,Medicare,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),277.59
+2026-10-09,CLM-DUP-0105,ENC-005664,Aetna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),393.16
+2026-10-13,CLM-DUP-0150,ENC-008815,Cigna,QA-003,Submission Date Before Service Date,Critical,4,Data Engineering (EHR Sync),247.11
+2026-10-01,CLM-DUP-0001,ENC-000533,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,91.71
+2026-10-02,CLM-DUP-0002,ENC-000873,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,322.09
+2026-10-02,CLM-DUP-0003,ENC-001150,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,381.28
+2026-10-04,CLM-DUP-0004,ENC-002288,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,274.99
+2026-10-06,CLM-DUP-0005,ENC-004039,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,268.88
+2026-10-03,CLM-DUP-0006,ENC-001727,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,254.61
+2026-10-08,CLM-DUP-0007,ENC-004990,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,183.04
+2026-10-07,CLM-DUP-0008,ENC-004229,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,479.91
+2026-10-10,CLM-DUP-0009,ENC-006665,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,263.92
+2026-10-11,CLM-DUP-0010,ENC-007599,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,413.82
+2026-10-14,CLM-DUP-0011,ENC-009211,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,82.25
+2026-10-08,CLM-DUP-0012,ENC-005400,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,125.23
+2026-10-13,CLM-DUP-0013,ENC-008654,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,418.43
+2026-10-11,CLM-DUP-0014,ENC-007174,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,394.28
+2026-10-07,CLM-DUP-0015,ENC-004402,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,86.37
+2026-10-01,CLM-DUP-0016,ENC-000252,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,285.18
+2026-10-04,CLM-DUP-0017,ENC-002169,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,153.89
+2026-10-04,CLM-DUP-0018,ENC-002665,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,279.0
+2026-10-04,CLM-DUP-0019,ENC-002292,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,476.96
+2026-10-10,CLM-DUP-0020,ENC-006476,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,393.12
+2026-10-12,CLM-DUP-0021,ENC-008244,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,281.25
+2026-10-05,CLM-DUP-0022,ENC-002911,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,202.97
+2026-10-13,CLM-DUP-0023,ENC-008471,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,429.53
+2026-10-01,CLM-DUP-0024,ENC-000519,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,146.54
+2026-10-04,CLM-DUP-0025,ENC-002535,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,235.7
+2026-10-03,CLM-DUP-0026,ENC-001609,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,110.35
+2026-10-01,CLM-DUP-0027,ENC-000097,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,277.59
+2026-10-01,CLM-DUP-0028,ENC-000578,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,89.83
+2026-10-07,CLM-DUP-0029,ENC-004642,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,196.61
+2026-10-14,CLM-DUP-0030,ENC-009219,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,240.59
+2026-10-07,CLM-DUP-0031,ENC-004848,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,384.34
+2026-10-12,CLM-DUP-0032,ENC-008034,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,185.6
+2026-10-11,CLM-DUP-0033,ENC-007582,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,235.06
+2026-10-02,CLM-DUP-0034,ENC-000959,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,288.57
+2026-10-12,CLM-DUP-0035,ENC-007961,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,275.44
+2026-10-09,CLM-DUP-0036,ENC-006190,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,282.56
+2026-10-07,CLM-DUP-0037,ENC-004282,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,374.57
+2026-10-14,CLM-DUP-0038,ENC-009569,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,434.6
+2026-10-06,CLM-DUP-0039,ENC-003652,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,290.34
+2026-10-01,CLM-DUP-0040,ENC-000040,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,170.25
+2026-10-02,CLM-DUP-0041,ENC-000783,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,224.25
+2026-10-04,CLM-DUP-0042,ENC-002690,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,374.59
+2026-10-01,CLM-DUP-0043,ENC-000511,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,123.8
+2026-10-05,CLM-DUP-0044,ENC-003425,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,8164.13
+2026-10-11,CLM-DUP-0045,ENC-007426,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,228.75
+2026-10-14,CLM-DUP-0046,ENC-009502,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,241.87
+2026-10-09,CLM-DUP-0047,ENC-005636,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,119.66
+2026-10-06,CLM-DUP-0048,ENC-003827,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,146.37
+2026-10-06,CLM-DUP-0049,ENC-003769,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,403.72
+2026-10-06,CLM-DUP-0050,ENC-003773,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,406.76
+2026-10-11,CLM-DUP-0051,ENC-007545,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,261.53
+2026-10-06,CLM-DUP-0052,ENC-003995,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,352.5
+2026-10-14,CLM-DUP-0053,ENC-009520,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,285.19
+2026-10-06,CLM-DUP-0054,ENC-004171,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,356.72
+2026-10-05,CLM-DUP-0055,ENC-002868,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,345.37
+2026-10-07,CLM-DUP-0056,ENC-004845,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,207.54
+2026-10-02,CLM-DUP-0057,ENC-001108,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,78.3
+2026-10-10,CLM-DUP-0058,ENC-006650,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,415.42
+2026-10-09,CLM-DUP-0059,ENC-006174,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,334.07
+2026-10-04,CLM-DUP-0060,ENC-002674,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,287.68
+2026-10-06,CLM-DUP-0061,ENC-003964,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,132.41
+2026-10-07,CLM-DUP-0062,ENC-004574,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,106.63
+2026-10-12,CLM-DUP-0063,ENC-007774,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,244.64
+2026-10-10,CLM-DUP-0064,ENC-006399,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,212.96
+2026-10-08,CLM-DUP-0065,ENC-004985,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,329.77
+2026-10-04,CLM-DUP-0066,ENC-002639,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,127.58
+2026-10-03,CLM-DUP-0067,ENC-001579,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,179.64
+2026-10-02,CLM-DUP-0068,ENC-000714,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,330.27
+2026-10-02,CLM-DUP-0069,ENC-000971,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,319.26
+2026-10-07,CLM-DUP-0070,ENC-004768,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,221.39
+2026-10-05,CLM-DUP-0071,ENC-003320,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,337.86
+2026-10-14,CLM-DUP-0072,ENC-009739,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,432.68
+2026-10-06,CLM-DUP-0073,ENC-003871,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,409.1
+2026-10-11,CLM-DUP-0074,ENC-007199,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,445.26
+2026-10-01,CLM-DUP-0075,ENC-000638,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,114.92
+2026-10-14,CLM-DUP-0076,ENC-009481,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,88.79
+2026-10-02,CLM-DUP-0077,ENC-001319,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,124.31
+2026-10-12,CLM-DUP-0078,ENC-008040,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,431.22
+2026-10-09,CLM-DUP-0079,ENC-005839,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,335.23
+2026-10-08,CLM-DUP-0080,ENC-005489,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,423.03
+2026-10-06,CLM-DUP-0081,ENC-003536,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,129.91
+2026-10-12,CLM-DUP-0082,ENC-008141,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,329.36
+2026-10-08,CLM-DUP-0083,ENC-005516,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,410.36
+2026-10-04,CLM-DUP-0084,ENC-002148,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,270.68
+2026-10-12,CLM-DUP-0085,ENC-007719,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,325.03
+2026-10-10,CLM-DUP-0086,ENC-006353,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,358.31
+2026-10-03,CLM-DUP-0087,ENC-001795,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,272.49
+2026-10-14,CLM-DUP-0088,ENC-009633,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,293.74
+2026-10-03,CLM-DUP-0089,ENC-001497,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,255.72
+2026-10-04,CLM-DUP-0090,ENC-002120,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,462.96
+2026-10-07,CLM-DUP-0091,ENC-004442,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,407.2
+2026-10-01,CLM-DUP-0092,ENC-000488,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,400.65
+2026-10-05,CLM-DUP-0093,ENC-003051,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,257.6
+2026-10-09,CLM-DUP-0094,ENC-005806,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,442.88
+2026-10-08,CLM-DUP-0095,ENC-005551,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,361.05
+2026-10-05,CLM-DUP-0096,ENC-003207,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,197.48
+2026-10-12,CLM-DUP-0097,ENC-008187,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,120.18
+2026-10-13,CLM-DUP-0098,ENC-008867,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,304.55
+2026-10-14,CLM-DUP-0099,ENC-009176,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,236.65
+2026-10-07,CLM-DUP-0100,ENC-004302,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,438.73
+2026-10-12,CLM-DUP-0101,ENC-008371,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,397.69
+2026-10-01,CLM-DUP-0102,ENC-000264,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,183.28
+2026-10-07,CLM-DUP-0103,ENC-004216,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,396.03
+2026-10-08,CLM-DUP-0104,ENC-005199,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,249.1
+2026-10-09,CLM-DUP-0105,ENC-005664,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,393.16
+2026-10-11,CLM-DUP-0106,ENC-007055,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,375.47
+2026-10-04,CLM-DUP-0107,ENC-002702,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,325.41
+2026-10-13,CLM-DUP-0108,ENC-008729,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,178.67
+2026-10-11,CLM-DUP-0109,ENC-007268,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,428.35
+2026-10-12,CLM-DUP-0110,ENC-008023,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,255.33
+2026-10-07,CLM-DUP-0111,ENC-004505,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,309.58
+2026-10-13,CLM-DUP-0112,ENC-008730,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,389.41
+2026-10-11,CLM-DUP-0113,ENC-007626,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,202.28
+2026-10-07,CLM-DUP-0114,ENC-004809,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,327.12
+2026-10-05,CLM-DUP-0115,ENC-003149,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,347.21
+2026-10-08,CLM-DUP-0116,ENC-005305,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,414.22
+2026-10-02,CLM-DUP-0117,ENC-001278,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,125.02
+2026-10-05,CLM-DUP-0118,ENC-002909,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,239.21
+2026-10-12,CLM-DUP-0119,ENC-008084,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,214.18
+2026-10-03,CLM-DUP-0120,ENC-001731,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,390.08
+2026-10-12,CLM-DUP-0121,ENC-007750,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,266.6
+2026-10-01,CLM-DUP-0122,ENC-000417,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,372.93
+2026-10-06,CLM-DUP-0123,ENC-003533,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,458.42
+2026-10-10,CLM-DUP-0124,ENC-006385,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,230.92
+2026-10-02,CLM-DUP-0125,ENC-001331,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,232.2
+2026-10-03,CLM-DUP-0126,ENC-001922,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,223.5
+2026-10-10,CLM-DUP-0127,ENC-006562,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,476.85
+2026-10-10,CLM-DUP-0128,ENC-006930,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,243.51
+2026-10-08,CLM-DUP-0129,ENC-005557,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,281.35
+2026-10-05,CLM-DUP-0130,ENC-003024,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,289.35
+2026-10-08,CLM-DUP-0131,ENC-004950,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,290.07
+2026-10-01,CLM-DUP-0132,ENC-000305,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,117.1
+2026-10-08,CLM-DUP-0133,ENC-005427,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,260.68
+2026-10-01,CLM-DUP-0134,ENC-000674,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,235.91
+2026-10-11,CLM-DUP-0135,ENC-007162,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,303.73
+2026-10-08,CLM-DUP-0136,ENC-005460,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,132.64
+2026-10-11,CLM-DUP-0137,ENC-007069,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,438.51
+2026-10-10,CLM-DUP-0138,ENC-006854,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,244.31
+2026-10-14,CLM-DUP-0139,ENC-009143,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,179.59
+2026-10-13,CLM-DUP-0140,ENC-008775,BlueCross,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,474.51
+2026-10-05,CLM-DUP-0141,ENC-003123,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,109.67
+2026-10-04,CLM-DUP-0142,ENC-002511,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,302.47
+2026-10-03,CLM-DUP-0143,ENC-001577,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,180.53
+2026-10-03,CLM-DUP-0144,ENC-001627,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,187.53
+2026-10-08,CLM-DUP-0145,ENC-005389,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,7778.49
+2026-10-07,CLM-DUP-0146,ENC-004240,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,170.18
+2026-10-05,CLM-DUP-0147,ENC-003078,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,93.67
+2026-10-09,CLM-DUP-0148,ENC-006189,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,99.95
+2026-10-05,CLM-DUP-0149,ENC-003334,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,155.96
+2026-10-13,CLM-DUP-0150,ENC-008815,Cigna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,247.11
+2026-10-08,CLM-DUP-0151,ENC-005528,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,161.2
+2026-10-09,CLM-DUP-0152,ENC-006093,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,415.49
+2026-10-14,CLM-DUP-0153,ENC-009775,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,333.95
+2026-10-08,CLM-DUP-0154,ENC-005007,Medicare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,5964.42
+2026-10-06,CLM-DUP-0155,ENC-003777,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,366.05
+2026-10-12,CLM-DUP-0156,ENC-008397,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,451.46
+2026-10-05,CLM-DUP-0157,ENC-003186,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,92.8
+2026-10-08,CLM-DUP-0158,ENC-005149,Medicaid,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,225.45
+2026-10-05,CLM-DUP-0159,ENC-003026,Aetna,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,203.96
+2026-10-01,CLM-DUP-0160,ENC-000312,UnitedHealthcare,QA-004,Duplicate Encounter Claim,Critical,4,RCM Global Operations,441.16
+2026-10-01,CLM-000026,ENC-000026,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),432.26
+2026-10-01,CLM-000156,ENC-000156,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),145.05
+2026-10-01,CLM-000192,ENC-000192,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),366.4
+2026-10-01,CLM-000253,ENC-000253,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),301.65
+2026-10-01,CLM-000286,ENC-000286,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),356.14
+2026-10-01,CLM-000374,ENC-000374,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),211.63
+2026-10-01,CLM-000378,ENC-000378,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),184.04
+2026-10-01,CLM-000582,ENC-000582,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),240.42
+2026-10-02,CLM-000891,ENC-000891,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),423.89
+2026-10-02,CLM-000990,ENC-000990,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),241.59
+2026-10-02,CLM-000994,ENC-000994,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),383.59
+2026-10-02,CLM-001226,ENC-001226,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),419.78
+2026-10-02,CLM-001263,ENC-001263,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),142.12
+2026-10-03,CLM-001454,ENC-001454,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),294.87
+2026-10-03,CLM-001503,ENC-001503,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),393.8
+2026-10-03,CLM-001727,ENC-001727,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),254.61
+2026-10-03,CLM-001740,ENC-001740,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),313.4
+2026-10-03,CLM-001870,ENC-001870,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),175.08
+2026-10-03,CLM-001915,ENC-001915,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),80.13
+2026-10-03,CLM-001926,ENC-001926,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),179.4
+2026-10-03,CLM-001996,ENC-001996,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),330.62
+2026-10-03,CLM-002067,ENC-002067,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),407.59
+2026-10-04,CLM-002160,ENC-002160,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),319.81
+2026-10-04,CLM-002461,ENC-002461,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),172.02
+2026-10-04,CLM-002509,ENC-002509,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),391.63
+2026-10-04,CLM-002631,ENC-002631,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),340.26
+2026-10-05,CLM-003119,ENC-003119,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),368.13
+2026-10-05,CLM-003272,ENC-003272,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),219.81
+2026-10-05,CLM-003319,ENC-003319,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),313.11
+2026-10-05,CLM-003363,ENC-003363,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),209.92
+2026-10-05,CLM-003430,ENC-003430,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),281.28
+2026-10-06,CLM-003516,ENC-003516,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),201.82
+2026-10-06,CLM-003761,ENC-003761,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),375.69
+2026-10-06,CLM-003846,ENC-003846,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),444.73
+2026-10-06,CLM-003888,ENC-003888,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),240.47
+2026-10-07,CLM-004241,ENC-004241,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),384.79
+2026-10-07,CLM-004243,ENC-004243,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),310.23
+2026-10-07,CLM-004248,ENC-004248,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),259.89
+2026-10-07,CLM-004275,ENC-004275,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),349.71
+2026-10-07,CLM-004615,ENC-004615,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),249.45
+2026-10-07,CLM-004656,ENC-004656,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),108.86
+2026-10-07,CLM-004767,ENC-004767,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),153.31
+2026-10-07,CLM-004892,ENC-004892,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),151.09
+2026-10-08,CLM-004934,ENC-004934,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),327.8
+2026-10-08,CLM-004936,ENC-004936,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),240.89
+2026-10-08,CLM-004969,ENC-004969,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),442.42
+2026-10-08,CLM-005039,ENC-005039,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),309.83
+2026-10-08,CLM-005152,ENC-005152,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),360.02
+2026-10-08,CLM-005306,ENC-005306,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),275.24
+2026-10-08,CLM-005384,ENC-005384,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),468.32
+2026-10-08,CLM-005528,ENC-005528,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),161.2
+2026-10-08,CLM-005529,ENC-005529,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),147.96
+2026-10-08,CLM-005555,ENC-005555,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),463.07
+2026-10-08,CLM-005574,ENC-005574,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),378.96
+2026-10-09,CLM-005632,ENC-005632,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),112.27
+2026-10-09,CLM-005666,ENC-005666,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),86.2
+2026-10-09,CLM-005869,ENC-005869,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),459.67
+2026-10-09,CLM-005873,ENC-005873,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),302.87
+2026-10-09,CLM-005960,ENC-005960,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),364.98
+2026-10-09,CLM-005981,ENC-005981,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),447.53
+2026-10-09,CLM-006059,ENC-006059,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),156.35
+2026-10-09,CLM-006066,ENC-006066,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),405.03
+2026-10-09,CLM-006200,ENC-006200,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),375.51
+2026-10-09,CLM-006236,ENC-006236,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),133.68
+2026-10-10,CLM-006404,ENC-006404,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),122.52
+2026-10-10,CLM-006433,ENC-006433,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),417.98
+2026-10-10,CLM-006765,ENC-006765,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),327.9
+2026-10-10,CLM-006787,ENC-006787,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),338.09
+2026-10-10,CLM-006818,ENC-006818,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),131.61
+2026-10-10,CLM-006884,ENC-006884,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),368.12
+2026-10-10,CLM-006961,ENC-006961,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),186.99
+2026-10-11,CLM-007143,ENC-007143,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),335.05
+2026-10-11,CLM-007168,ENC-007168,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),315.4
+2026-10-11,CLM-007189,ENC-007189,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),253.99
+2026-10-11,CLM-007234,ENC-007234,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),216.61
+2026-10-11,CLM-007460,ENC-007460,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),134.33
+2026-10-11,CLM-007561,ENC-007561,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),171.77
+2026-10-11,CLM-007638,ENC-007638,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),106.67
+2026-10-11,CLM-007640,ENC-007640,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),150.5
+2026-10-11,CLM-007699,ENC-007699,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),82.99
+2026-10-12,CLM-007867,ENC-007867,Medicare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),351.17
+2026-10-12,CLM-007898,ENC-007898,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),273.7
+2026-10-12,CLM-007979,ENC-007979,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),170.82
+2026-10-12,CLM-008049,ENC-008049,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),367.16
+2026-10-12,CLM-008073,ENC-008073,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),413.51
+2026-10-12,CLM-008090,ENC-008090,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),249.64
+2026-10-12,CLM-008103,ENC-008103,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),470.62
+2026-10-12,CLM-008210,ENC-008210,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),204.25
+2026-10-12,CLM-008322,ENC-008322,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),225.02
+2026-10-13,CLM-008415,ENC-008415,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),337.74
+2026-10-13,CLM-008440,ENC-008440,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),405.06
+2026-10-13,CLM-008531,ENC-008531,Medicaid,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),312.89
+2026-10-13,CLM-008814,ENC-008814,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),443.79
+2026-10-13,CLM-008923,ENC-008923,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),229.53
+2026-10-14,CLM-009138,ENC-009138,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),82.34
+2026-10-14,CLM-009442,ENC-009442,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),389.28
+2026-10-14,CLM-009593,ENC-009593,BlueCross,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),151.98
+2026-10-14,CLM-009679,ENC-009679,UnitedHealthcare,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),185.7
+2026-10-14,CLM-009711,ENC-009711,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),350.43
+2026-10-03,CLM-DUP-0006,ENC-001727,Cigna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),254.61
+2026-10-08,CLM-DUP-0151,ENC-005528,Aetna,QA-005,Negative or Zero Billed Charge,High,12,Data Engineering (Billing Feed),161.2
+2026-10-01,CLM-000027,ENC-000027,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,477.09
+2026-10-01,CLM-000181,ENC-000181,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,404.94
+2026-10-01,CLM-000190,ENC-000190,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,471.36
+2026-10-01,CLM-000210,ENC-000210,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,168.74
+2026-10-01,CLM-000280,ENC-000280,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,448.78
+2026-10-01,CLM-000327,ENC-000327,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,334.9
+2026-10-01,CLM-000343,ENC-000343,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,409.65
+2026-10-01,CLM-000501,ENC-000501,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,410.96
+2026-10-01,CLM-000564,ENC-000564,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,223.07
+2026-10-01,CLM-000624,ENC-000624,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,230.66
+2026-10-02,CLM-000933,ENC-000933,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,94.11
+2026-10-02,CLM-000935,ENC-000935,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,242.52
+2026-10-02,CLM-001075,ENC-001075,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,75.37
+2026-10-02,CLM-001356,ENC-001356,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,365.78
+2026-10-03,CLM-001525,ENC-001525,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,100.91
+2026-10-03,CLM-001581,ENC-001581,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,287.06
+2026-10-03,CLM-001599,ENC-001599,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,96.08
+2026-10-03,CLM-001704,ENC-001704,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,211.43
+2026-10-03,CLM-001761,ENC-001761,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,321.77
+2026-10-03,CLM-001776,ENC-001776,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,268.16
+2026-10-03,CLM-001800,ENC-001800,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,453.2
+2026-10-03,CLM-001830,ENC-001830,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,399.25
+2026-10-03,CLM-001896,ENC-001896,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,245.75
+2026-10-03,CLM-001929,ENC-001929,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,237.94
+2026-10-04,CLM-002131,ENC-002131,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,334.12
+2026-10-04,CLM-002185,ENC-002185,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,86.92
+2026-10-04,CLM-002215,ENC-002215,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,348.73
+2026-10-04,CLM-002225,ENC-002225,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,78.68
+2026-10-04,CLM-002326,ENC-002326,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,243.2
+2026-10-04,CLM-002469,ENC-002469,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,390.69
+2026-10-04,CLM-002488,ENC-002488,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,161.06
+2026-10-04,CLM-002615,ENC-002615,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,392.95
+2026-10-04,CLM-002637,ENC-002637,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,359.43
+2026-10-04,CLM-002700,ENC-002700,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,474.75
+2026-10-04,CLM-002738,ENC-002738,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,473.71
+2026-10-05,CLM-002803,ENC-002803,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,368.95
+2026-10-05,CLM-002840,ENC-002840,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,465.09
+2026-10-05,CLM-002880,ENC-002880,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,276.65
+2026-10-05,CLM-002964,ENC-002964,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,313.43
+2026-10-05,CLM-002969,ENC-002969,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,255.53
+2026-10-05,CLM-003084,ENC-003084,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,109.33
+2026-10-05,CLM-003108,ENC-003108,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,110.91
+2026-10-05,CLM-003153,ENC-003153,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,235.92
+2026-10-05,CLM-003188,ENC-003188,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,206.46
+2026-10-05,CLM-003221,ENC-003221,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,219.57
+2026-10-05,CLM-003238,ENC-003238,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,406.65
+2026-10-05,CLM-003392,ENC-003392,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,145.37
+2026-10-05,CLM-003399,ENC-003399,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,175.32
+2026-10-06,CLM-003972,ENC-003972,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,187.48
+2026-10-06,CLM-004116,ENC-004116,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,345.84
+2026-10-07,CLM-004207,ENC-004207,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,176.29
+2026-10-07,CLM-004339,ENC-004339,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,175.18
+2026-10-07,CLM-004349,ENC-004349,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,83.25
+2026-10-07,CLM-004360,ENC-004360,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,163.13
+2026-10-07,CLM-004389,ENC-004389,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,284.35
+2026-10-07,CLM-004399,ENC-004399,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,207.87
+2026-10-07,CLM-004442,ENC-004442,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,407.2
+2026-10-07,CLM-004666,ENC-004666,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,225.93
+2026-10-07,CLM-004706,ENC-004706,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,158.2
+2026-10-08,CLM-005012,ENC-005012,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,301.25
+2026-10-08,CLM-005016,ENC-005016,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,93.57
+2026-10-08,CLM-005088,ENC-005088,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,93.88
+2026-10-08,CLM-005117,ENC-005117,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,269.2
+2026-10-08,CLM-005122,ENC-005122,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,284.13
+2026-10-08,CLM-005249,ENC-005249,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,256.54
+2026-10-08,CLM-005269,ENC-005269,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,171.92
+2026-10-08,CLM-005432,ENC-005432,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,428.07
+2026-10-08,CLM-005593,ENC-005593,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,157.98
+2026-10-09,CLM-005695,ENC-005695,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,305.36
+2026-10-09,CLM-005734,ENC-005734,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,91.74
+2026-10-09,CLM-005892,ENC-005892,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,222.43
+2026-10-09,CLM-005900,ENC-005900,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,275.63
+2026-10-09,CLM-005984,ENC-005984,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,138.37
+2026-10-09,CLM-006099,ENC-006099,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,118.26
+2026-10-10,CLM-006346,ENC-006346,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,92.06
+2026-10-10,CLM-006554,ENC-006554,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,332.07
+2026-10-10,CLM-006652,ENC-006652,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,222.53
+2026-10-10,CLM-006693,ENC-006693,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,194.35
+2026-10-10,CLM-006724,ENC-006724,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,383.78
+2026-10-10,CLM-006838,ENC-006838,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,276.64
+2026-10-11,CLM-007156,ENC-007156,UnitedHealthcare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,130.43
+2026-10-11,CLM-007211,ENC-007211,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,109.94
+2026-10-11,CLM-007520,ENC-007520,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,224.85
+2026-10-11,CLM-007550,ENC-007550,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,138.85
+2026-10-11,CLM-007613,ENC-007613,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,279.02
+2026-10-11,CLM-007672,ENC-007672,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,340.85
+2026-10-12,CLM-007800,ENC-007800,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,472.19
+2026-10-12,CLM-007897,ENC-007897,BlueCross,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,197.18
+2026-10-12,CLM-007900,ENC-007900,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,136.11
+2026-10-12,CLM-008085,ENC-008085,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,372.2
+2026-10-12,CLM-008201,ENC-008201,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,416.2
+2026-10-12,CLM-008336,ENC-008336,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,85.85
+2026-10-13,CLM-008537,ENC-008537,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,101.91
+2026-10-13,CLM-008606,ENC-008606,Cigna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,158.91
+2026-10-13,CLM-008648,ENC-008648,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,207.03
+2026-10-14,CLM-009112,ENC-009112,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,81.8
+2026-10-14,CLM-009134,ENC-009134,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,270.39
+2026-10-14,CLM-009158,ENC-009158,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,121.16
+2026-10-14,CLM-009422,ENC-009422,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,263.73
+2026-10-14,CLM-009500,ENC-009500,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,281.48
+2026-10-14,CLM-009514,ENC-009514,Medicaid,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,403.21
+2026-10-14,CLM-009630,ENC-009630,Medicare,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,183.19
+2026-10-07,CLM-DUP-0091,ENC-004442,Aetna,QA-006,Malformed 10-Digit Provider NPI,High,12,Provider Credentialing,407.2
+2026-10-01,CLM-000015,ENC-000015,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,462.64
+2026-10-01,CLM-000301,ENC-000301,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,426.13
+2026-10-01,CLM-000387,ENC-000387,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,419.61
+2026-10-01,CLM-000504,ENC-000504,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,437.2
+2026-10-01,CLM-000675,ENC-000675,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,188.49
+2026-10-02,CLM-000764,ENC-000764,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,96.77
+2026-10-02,CLM-000774,ENC-000774,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,135.91
+2026-10-02,CLM-000927,ENC-000927,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,102.27
+2026-10-02,CLM-000956,ENC-000956,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,421.07
+2026-10-02,CLM-001090,ENC-001090,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,179.22
+2026-10-02,CLM-001101,ENC-001101,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,397.42
+2026-10-02,CLM-001132,ENC-001132,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,401.77
+2026-10-02,CLM-001188,ENC-001188,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,138.61
+2026-10-02,CLM-001284,ENC-001284,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,260.57
+2026-10-03,CLM-001458,ENC-001458,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,111.45
+2026-10-03,CLM-001511,ENC-001511,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,261.13
+2026-10-03,CLM-001589,ENC-001589,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,77.0
+2026-10-03,CLM-001593,ENC-001593,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,130.09
+2026-10-03,CLM-001821,ENC-001821,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,396.41
+2026-10-03,CLM-001875,ENC-001875,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,444.15
+2026-10-03,CLM-001970,ENC-001970,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,383.68
+2026-10-03,CLM-002098,ENC-002098,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,148.06
+2026-10-04,CLM-002143,ENC-002143,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,337.57
+2026-10-04,CLM-002159,ENC-002159,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,150.9
+2026-10-04,CLM-002167,ENC-002167,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,311.11
+2026-10-04,CLM-002178,ENC-002178,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,240.05
+2026-10-04,CLM-002223,ENC-002223,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,154.78
+2026-10-04,CLM-002299,ENC-002299,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,376.14
+2026-10-04,CLM-002487,ENC-002487,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,361.5
+2026-10-04,CLM-002665,ENC-002665,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,279.0
+2026-10-04,CLM-002719,ENC-002719,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,178.37
+2026-10-04,CLM-002784,ENC-002784,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,140.69
+2026-10-05,CLM-002911,ENC-002911,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,202.97
+2026-10-05,CLM-002970,ENC-002970,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,417.39
+2026-10-05,CLM-003028,ENC-003028,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,429.55
+2026-10-05,CLM-003316,ENC-003316,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,358.98
+2026-10-05,CLM-003468,ENC-003468,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,378.26
+2026-10-06,CLM-003550,ENC-003550,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,417.74
+2026-10-06,CLM-003835,ENC-003835,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,258.19
+2026-10-06,CLM-004065,ENC-004065,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,327.06
+2026-10-07,CLM-004233,ENC-004233,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,206.75
+2026-10-07,CLM-004325,ENC-004325,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,249.64
+2026-10-07,CLM-004329,ENC-004329,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,353.82
+2026-10-07,CLM-004453,ENC-004453,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,317.91
+2026-10-07,CLM-004873,ENC-004873,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,250.24
+2026-10-07,CLM-004897,ENC-004897,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,178.06
+2026-10-08,CLM-005113,ENC-005113,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,335.28
+2026-10-08,CLM-005352,ENC-005352,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,434.75
+2026-10-08,CLM-005482,ENC-005482,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,256.75
+2026-10-09,CLM-005617,ENC-005617,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,413.22
+2026-10-09,CLM-005696,ENC-005696,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,206.93
+2026-10-09,CLM-005925,ENC-005925,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,104.77
+2026-10-09,CLM-005979,ENC-005979,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,406.49
+2026-10-09,CLM-005997,ENC-005997,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,305.89
+2026-10-09,CLM-006023,ENC-006023,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,280.18
+2026-10-10,CLM-006375,ENC-006375,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,184.75
+2026-10-10,CLM-006573,ENC-006573,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,177.9
+2026-10-10,CLM-006676,ENC-006676,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,401.91
+2026-10-10,CLM-006817,ENC-006817,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,377.12
+2026-10-10,CLM-006954,ENC-006954,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,155.0
+2026-10-11,CLM-007021,ENC-007021,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,243.34
+2026-10-11,CLM-007333,ENC-007333,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,343.19
+2026-10-11,CLM-007482,ENC-007482,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,338.75
+2026-10-11,CLM-007523,ENC-007523,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,449.6
+2026-10-11,CLM-007558,ENC-007558,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,275.72
+2026-10-11,CLM-007631,ENC-007631,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,479.22
+2026-10-12,CLM-007887,ENC-007887,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,381.95
+2026-10-12,CLM-008043,ENC-008043,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,241.58
+2026-10-12,CLM-008179,ENC-008179,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,142.7
+2026-10-13,CLM-008434,ENC-008434,Medicare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,282.72
+2026-10-13,CLM-008646,ENC-008646,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,127.42
+2026-10-13,CLM-008685,ENC-008685,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,277.49
+2026-10-13,CLM-008688,ENC-008688,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,362.33
+2026-10-13,CLM-008793,ENC-008793,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,279.51
+2026-10-13,CLM-008813,ENC-008813,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,313.31
+2026-10-13,CLM-008896,ENC-008896,Aetna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,186.78
+2026-10-13,CLM-009034,ENC-009034,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,137.36
+2026-10-14,CLM-009117,ENC-009117,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,373.44
+2026-10-14,CLM-009312,ENC-009312,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,252.75
+2026-10-14,CLM-009356,ENC-009356,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,120.24
+2026-10-14,CLM-009478,ENC-009478,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,404.61
+2026-10-14,CLM-009485,ENC-009485,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,461.49
+2026-10-14,CLM-009568,ENC-009568,UnitedHealthcare,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,181.69
+2026-10-14,CLM-009734,ENC-009734,Medicaid,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,428.43
+2026-10-04,CLM-DUP-0018,ENC-002665,BlueCross,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,279.0
+2026-10-05,CLM-DUP-0022,ENC-002911,Cigna,QA-007,Invalid 5-Digit CPT Code,High,12,Medical Coding & Billing Ops,202.97
+2026-10-01,CLM-000135,ENC-000135,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5766.9
+2026-10-01,CLM-000191,ENC-000191,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7823.26
+2026-10-01,CLM-000242,ENC-000242,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6274.49
+2026-10-01,CLM-000338,ENC-000338,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6309.88
+2026-10-02,CLM-000745,ENC-000745,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7714.12
+2026-10-02,CLM-000897,ENC-000897,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8301.42
+2026-10-02,CLM-000947,ENC-000947,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,9046.6
+2026-10-02,CLM-000969,ENC-000969,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8162.29
+2026-10-02,CLM-001044,ENC-001044,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7047.49
+2026-10-02,CLM-001135,ENC-001135,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6372.13
+2026-10-02,CLM-001315,ENC-001315,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6659.54
+2026-10-02,CLM-001326,ENC-001326,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7086.48
+2026-10-03,CLM-001610,ENC-001610,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,9058.18
+2026-10-03,CLM-001723,ENC-001723,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6347.68
+2026-10-03,CLM-001750,ENC-001750,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7314.6
+2026-10-03,CLM-001774,ENC-001774,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,9166.09
+2026-10-03,CLM-001838,ENC-001838,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6883.87
+2026-10-03,CLM-001894,ENC-001894,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7996.76
+2026-10-03,CLM-001993,ENC-001993,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8464.18
+2026-10-04,CLM-002289,ENC-002289,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7780.95
+2026-10-04,CLM-002575,ENC-002575,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6165.38
+2026-10-04,CLM-002654,ENC-002654,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,9139.92
+2026-10-05,CLM-003049,ENC-003049,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7828.96
+2026-10-05,CLM-003142,ENC-003142,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7074.07
+2026-10-05,CLM-003249,ENC-003249,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8163.31
+2026-10-05,CLM-003253,ENC-003253,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8419.56
+2026-10-05,CLM-003283,ENC-003283,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8933.51
+2026-10-05,CLM-003284,ENC-003284,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7796.27
+2026-10-05,CLM-003338,ENC-003338,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5913.15
+2026-10-05,CLM-003425,ENC-003425,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8164.13
+2026-10-05,CLM-003438,ENC-003438,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7818.6
+2026-10-05,CLM-003444,ENC-003444,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8580.41
+2026-10-06,CLM-003538,ENC-003538,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7077.03
+2026-10-06,CLM-003561,ENC-003561,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7444.99
+2026-10-06,CLM-003640,ENC-003640,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7540.04
+2026-10-06,CLM-003681,ENC-003681,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7029.65
+2026-10-06,CLM-003709,ENC-003709,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7078.08
+2026-10-06,CLM-003817,ENC-003817,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8033.33
+2026-10-06,CLM-003863,ENC-003863,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8924.4
+2026-10-06,CLM-004185,ENC-004185,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5636.4
+2026-10-07,CLM-004498,ENC-004498,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8792.87
+2026-10-07,CLM-004619,ENC-004619,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6227.74
+2026-10-07,CLM-004650,ENC-004650,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6209.37
+2026-10-07,CLM-004748,ENC-004748,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8236.96
+2026-10-07,CLM-004772,ENC-004772,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6372.78
+2026-10-07,CLM-004831,ENC-004831,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,9168.71
+2026-10-07,CLM-004836,ENC-004836,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6523.05
+2026-10-08,CLM-004919,ENC-004919,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5975.9
+2026-10-08,CLM-005007,ENC-005007,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5964.42
+2026-10-08,CLM-005389,ENC-005389,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7778.49
+2026-10-08,CLM-005493,ENC-005493,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6694.45
+2026-10-09,CLM-005752,ENC-005752,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,9066.78
+2026-10-09,CLM-005912,ENC-005912,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8711.22
+2026-10-09,CLM-006041,ENC-006041,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8582.71
+2026-10-09,CLM-006170,ENC-006170,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7713.26
+2026-10-09,CLM-006205,ENC-006205,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6072.0
+2026-10-10,CLM-006434,ENC-006434,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6471.53
+2026-10-10,CLM-006550,ENC-006550,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5932.54
+2026-10-10,CLM-006727,ENC-006727,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8479.92
+2026-10-10,CLM-006806,ENC-006806,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8938.0
+2026-10-10,CLM-006900,ENC-006900,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8927.6
+2026-10-10,CLM-006902,ENC-006902,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6117.01
+2026-10-11,CLM-007033,ENC-007033,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8919.13
+2026-10-11,CLM-007226,ENC-007226,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5452.14
+2026-10-11,CLM-007245,ENC-007245,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6785.98
+2026-10-11,CLM-007281,ENC-007281,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8903.72
+2026-10-11,CLM-007352,ENC-007352,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5725.41
+2026-10-11,CLM-007354,ENC-007354,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8342.33
+2026-10-11,CLM-007359,ENC-007359,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8619.4
+2026-10-11,CLM-007381,ENC-007381,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5609.03
+2026-10-11,CLM-007386,ENC-007386,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7178.43
+2026-10-11,CLM-007511,ENC-007511,Aetna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8349.4
+2026-10-12,CLM-007715,ENC-007715,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6878.1
+2026-10-12,CLM-007978,ENC-007978,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6137.39
+2026-10-12,CLM-008020,ENC-008020,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5776.46
+2026-10-12,CLM-008050,ENC-008050,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7566.82
+2026-10-12,CLM-008204,ENC-008204,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7690.17
+2026-10-12,CLM-008311,ENC-008311,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7925.03
+2026-10-12,CLM-008391,ENC-008391,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5961.28
+2026-10-13,CLM-008732,ENC-008732,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8677.18
+2026-10-13,CLM-008904,ENC-008904,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7993.94
+2026-10-13,CLM-008996,ENC-008996,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7999.28
+2026-10-13,CLM-009041,ENC-009041,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6079.75
+2026-10-14,CLM-009132,ENC-009132,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8031.43
+2026-10-14,CLM-009231,ENC-009231,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5853.29
+2026-10-14,CLM-009377,ENC-009377,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6202.39
+2026-10-14,CLM-009490,ENC-009490,Medicaid,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,6105.01
+2026-10-14,CLM-009686,ENC-009686,Cigna,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8194.55
+2026-10-05,CLM-DUP-0044,ENC-003425,BlueCross,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,8164.13
+2026-10-08,CLM-DUP-0145,ENC-005389,UnitedHealthcare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,7778.49
+2026-10-08,CLM-DUP-0154,ENC-005007,Medicare,QA-008,High-Value Charge Outlier,Warning,24,Senior RCM Auditor,5964.42

@@ -1,0 +1,54 @@
+{
+  "alert_clean_claim_threshold_pct": 90.0,
+  "high_value_charge_threshold_usd": 5000.0,
+  "rules": {
+    "QA-001": {
+      "issue_type": "Missing or Malformed ICD-10 Code",
+      "severity": "Critical",
+      "sla_hours": 4,
+      "assigned_team": "Medical Coding & Billing Ops"
+    },
+    "QA-002": {
+      "issue_type": "Missing Patient Insurance ID",
+      "severity": "Critical",
+      "sla_hours": 4,
+      "assigned_team": "Account Management"
+    },
+    "QA-003": {
+      "issue_type": "Submission Date Before Service Date",
+      "severity": "Critical",
+      "sla_hours": 4,
+      "assigned_team": "Data Engineering (EHR Sync)"
+    },
+    "QA-004": {
+      "issue_type": "Duplicate Encounter Claim",
+      "severity": "Critical",
+      "sla_hours": 4,
+      "assigned_team": "RCM Global Operations"
+    },
+    "QA-005": {
+      "issue_type": "Negative or Zero Billed Charge",
+      "severity": "High",
+      "sla_hours": 12,
+      "assigned_team": "Data Engineering (Billing Feed)"
+    },
+    "QA-006": {
+      "issue_type": "Malformed 10-Digit Provider NPI",
+      "severity": "High",
+      "sla_hours": 12,
+      "assigned_team": "Provider Credentialing"
+    },
+    "QA-007": {
+      "issue_type": "Invalid 5-Digit CPT Code",
+      "severity": "High",
+      "sla_hours": 12,
+      "assigned_team": "Medical Coding & Billing Ops"
+    },
+    "QA-008": {
+      "issue_type": "High-Value Charge Outlier",
+      "severity": "Warning",
+      "sla_hours": 24,
+      "assigned_team": "Senior RCM Auditor"
+    }
+  }
+}
